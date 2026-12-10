@@ -32,4 +32,4 @@ I used Generative AI tools as a learning aid throughout this course. I used them
 - Project 7 Chapter 16: Natural Language Processing<br>
 <br>
   **Link to the Project Notebooks:** <br>
-[Link to Project on Google]([https://drive.google.com/drive/folders/1JZK-41Ci_OF5fe-qQuOUXVrW_qJdbcs_?usp=sharing](https://drive.google.com/drive/folders/1TtRvdqQn7eL5E2Pa3fNfIiTc4nnvyYto?usp=sharing)))
+[Link to Project on Google]([(https://drive.google.com/drive/folders/1TtRvdqQn7eL5E2Pa3fNfIiTc4nnvyYto?usp=sharing)](https://drive.google.com/drive/folders/1TtRvdqQn7eL5E2Pa3fNfIiTc4nnvyYto?usp=sharing)))
